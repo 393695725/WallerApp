@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary">#1565C0</color>
+    <color name="primaryVariant">#0D47A1</color>
+    <color name="onPrimary">#FFFFFF</color>
+    <color name="secondary">#1976D2</color>
+    <color name="secondaryVariant">#0D47A1</color>
+    <color name="onSecondary">#FFFFFF</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="black">#FF000000</color>
+
+    <!-- 语义文字色：跟随深色模式翻转（见 values-night/colors.xml） -->
+    <color name="text_primary">#212121</color>
+    <color name="text_secondary">#666666</color>
+    <color name="text_hint">#999999</color>
+
+    <!-- 语义表面/描边色：输入框、卡片等跟随深色模式 -->
+    <color name="surface">#FFFFFF</color>
+    <color name="outline">#BDBDBD</color>
+
+    <!-- 输入框聚焦态背景：浅主色，跟随深色模式翻转 -->
+    <color name="edittext_focused_bg">#EAF2FB</color>
+
+    <!-- 统计顶部金额配色：收入=绿，支出=红，净资产=蓝（与国内习惯及用户要求一致） -->
+    <color name="income_color">#2E7D32</color>
+    <color name="expense_color">#D32F2F</color>
+    <color name="net_color">#1565C0</color>
+
+    <!-- 图表调色板（深蓝主色，避免绿色） -->
+    <color name="chart_1">#1565C0</color>
+    <color name="chart_2">#1E88E5</color>
+    <color name="chart_3">#42A5F5</color>
+    <color name="chart_4">#0D47A1</color>
+    <color name="chart_5">#7E57C2</color>
+    <color name="chart_6">#FFA726</color>
+    <color name="chart_7">#26C6DA</color>
+    <color name="chart_8">#5C6BC0</color>
+</resources>

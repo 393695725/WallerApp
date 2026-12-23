@@ -1,0 +1,36 @@
+package com.wallerapp.data.dao;
+
+import androidx.lifecycle.LiveData;
+import androidx.room.Dao;
+import androidx.room.Delete;
+import androidx.room.Insert;
+import androidx.room.Query;
+import androidx.room.Update;
+
+import com.wallerapp.data.entity.Account;
+
+import java.util.List;
+
+@Dao
+public interface AccountDao {
+    @Insert
+    long insert(Account account);
+
+    @Update
+    void update(Account account);
+
+    @Delete
+    void delete(Account account);
+
+    @Query("SELECT * FROM accounts ORDER BY sortOrder ASC, id ASC")
+    LiveData<List<Account>> getAll();
+
+    @Query("SELECT * FROM accounts ORDER BY sortOrder ASC, id ASC")
+    List<Account> getAllSync();
+
+    @Query("SELECT * FROM accounts WHERE id = :id")
+    Account getById(long id);
+
+    @Query("SELECT COALESCE(MAX(sortOrder), 0) FROM accounts")
+    int getMaxSortOrder();
+}

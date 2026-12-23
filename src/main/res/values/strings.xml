@@ -1,0 +1,139 @@
+<resources>
+    <string name="app_name">账户记录</string>
+    <string name="hello_world">Hello World!</string>
+
+    <!-- 底部导航 -->
+    <string name="nav_record">记录</string>
+    <string name="nav_all">所有记录</string>
+    <string name="nav_stats">统计</string>
+    <string name="nav_settings">设置</string>
+    <string name="nav_about">关于</string>
+
+    <!-- 标题 -->
+    <string name="title_record">记录</string>
+    <string name="title_all">所有记录</string>
+    <string name="title_stats">统计</string>
+    <string name="title_settings">设置</string>
+    <string name="title_about">关于</string>
+
+    <!-- 记录页 -->
+    <string name="section_incremental">增量记录</string>
+    <string name="section_full">全量记录</string>
+    <string name="section_recent">最近记录</string>
+    <string name="label_type">类型</string>
+    <string name="type_income">收入</string>
+    <string name="type_expense">支出</string>
+    <string name="label_account">账户</string>
+    <string name="label_category">分类</string>
+    <string name="label_ym">日期</string>
+    <string name="hint_amount">金额（元）</string>
+    <string name="hint_amount_short">金额</string>
+    <string name="hint_note">备注</string>
+    <string name="hint_note_short">备注</string>
+    <string name="btn_save">保存</string>
+    <string name="text_select">请选择</string>
+    <string name="recent_empty">暂无记录</string>
+    <string name="full_hint">输入该账户该月末余额，系统自动与上月对比记为增加或减少</string>
+    <string name="category_optional">（可选）</string>
+    <string name="category_none">无</string>
+    <string name="label_name">名称</string>
+    <string name="no_account">请先在「设置」中添加账户</string>
+
+    <!-- 资产转移 -->
+    <string name="section_transfer">资产转移</string>
+    <string name="transfer_hint">从转出账户转入目标账户，不计收入支出</string>
+    <string name="label_from_account">转出账户</string>
+    <string name="label_to_account">转入账户</string>
+    <string name="type_transfer">转账</string>
+    <string name="toast_same_account">转出和转入账户不能相同</string>
+    <string name="toast_transfer_edit_unsupported">转账记录暂不支持编辑，可删除后重新添加</string>
+
+    <!-- 所有记录页 -->
+    <string name="filter_account">账户</string>
+    <string name="filter_type">类型</string>
+    <string name="col_ym">日期</string>
+    <string name="col_account">账户</string>
+    <string name="col_category">分类</string>
+    <string name="col_type">类型</string>
+    <string name="col_amount">金额</string>
+    <string name="actions">操作</string>
+    <string name="filter_all">全部</string>
+    <string name="hint_search">搜索备注</string>
+    <string name="label_sort">排序</string>
+    <string name="sort_time_desc">从新到旧</string>
+    <string name="sort_time_asc">从早到晚</string>
+    <string name="sort_amount_desc">金额大到小</string>
+    <string name="sort_amount_asc">金额小到大</string>
+    <string name="page_size">每页条数</string>
+    <string name="page_prev">上一页</string>
+    <string name="page_next">下一页</string>
+    <string name="page_info">第 %1$d / %2$d 页</string>
+    <string name="count_info">共 %1$d 条</string>
+    <string name="empty_records">暂无记录</string>
+    <string name="edit">编辑</string>
+    <string name="delete">删除</string>
+    <string name="dialog_edit_title">编辑记录</string>
+    <string name="dialog_amount">金额（元）</string>
+    <string name="dialog_note">备注</string>
+    <string name="confirm">确定</string>
+    <string name="cancel">取消</string>
+    <string name="confirm_delete">确定删除？此操作不可撤销</string>
+
+    <!-- 统计页 -->
+    <string name="total_income">总收入</string>
+    <string name="total_expense">总支出</string>
+    <string name="net_worth">净资产</string>
+    <string name="chart_trend">资产趋势图</string>
+    <string name="chart_monthly">月度资产图</string>
+    <string name="chart_account_dist">账户分布图</string>
+    <string name="chart_per_account">每个账户金额</string>
+    <string name="chart_ie">收入支出图</string>
+    <string name="chart_category">收支构成（按分类）</string>
+    <string name="filter_window">时间范围</string>
+    <string name="window_all">全部</string>
+    <string name="window_6m">近6个月</string>
+    <string name="window_12m">近12个月</string>
+    <string name="window_24m">近24个月</string>
+    <string name="window_custom">自定义</string>
+    <string name="custom_recent">最近</string>
+    <string name="custom_months">个月（1-12）</string>
+    <string name="yearly_net_worth">年度净资产</string>
+    <string name="cat_income">收入构成</string>
+    <string name="cat_expense">支出构成</string>
+    <string name="chart_type_line">折线图</string>
+    <string name="chart_type_bar">柱状图</string>
+    <string name="ie_filter_all">全部</string>
+    <string name="ie_filter_income">仅收入</string>
+    <string name="ie_filter_expense">仅支出</string>
+
+    <!-- 统计页：时间范围 / 范围数字 / 跟随开关 -->
+    <string name="window_3m">近3个月</string>
+    <string name="range_label">筛选范围（非全部）：%1$s</string>
+    <string name="range_all_label">筛选范围：全部</string>
+    <string name="range_custom">最近%1$d个月</string>
+    <string name="follow_range">跟随范围</string>
+    <string name="range_income">收入 %1$s</string>
+    <string name="range_expense">支出 %1$s</string>
+    <string name="range_net">净资产 %1$s</string>
+
+    <!-- 设置页 -->
+    <string name="settings_accounts">账户管理</string>
+    <string name="settings_categories">分类管理</string>
+    <string name="add_account">添加账户</string>
+    <string name="add_category">添加分类</string>
+    <string name="account_name">账户名称</string>
+    <string name="category_name">分类名称</string>
+    <string name="cat_type_both">通用</string>
+    <string name="cat_type_income">仅收入</string>
+    <string name="cat_type_expense">仅支出</string>
+    <string name="move_up">上移</string>
+    <string name="move_down">下移</string>
+    <string name="night_mode">深色模式</string>
+
+    <!-- 提示 -->
+    <string name="toast_saved">已保存</string>
+    <string name="toast_fill">请填写完整信息</string>
+    <string name="toast_ym_invalid">年月格式应为 YYYY-MM（如 2026-06）</string>
+    <string name="toast_deleted">已删除</string>
+    <string name="toast_no_account">请先添加账户</string>
+</resources>

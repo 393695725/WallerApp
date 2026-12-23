@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 关于页文字，可直接在此修改 -->
+    <string name="about_text">这是一个记录账户收支金额的app\n
+        可以记录每一笔收支情况,也可以记录当月账户总金额,自动计算当月收支\n
+        版本v1.0.0\n
+        作者QQ:393695725</string>
+</resources>

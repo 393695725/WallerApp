@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/statsFragment">
+
+    <fragment
+        android:id="@+id/recordFragment"
+        android:name="com.wallerapp.ui.record.RecordFragment"
+        android:label="@string/title_record" />
+
+    <fragment
+        android:id="@+id/allRecordsFragment"
+        android:name="com.wallerapp.ui.allrecords.AllRecordsFragment"
+        android:label="@string/title_all" />
+
+    <fragment
+        android:id="@+id/statsFragment"
+        android:name="com.wallerapp.ui.stats.StatsFragment"
+        android:label="@string/title_stats" />
+
+    <fragment
+        android:id="@+id/settingsFragment"
+        android:name="com.wallerapp.ui.settings.SettingsFragment"
+        android:label="@string/title_settings" />
+
+    <fragment
+        android:id="@+id/aboutFragment"
+        android:name="com.wallerapp.ui.about.AboutFragment"
+        android:label="@string/title_about" />
+
+</navigation>
